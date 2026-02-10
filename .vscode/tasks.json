@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "npm install (with nvm)",
+      "type": "shell",
+      "command": "bash",
+      "args": ["${workspaceFolder}/scripts/ensure-node.sh", "npm", "install"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": "build",
+      "presentation": { "reveal": "always" }
+    },
+    {
+      "label": "Expo start (with nvm)",
+      "type": "shell",
+      "command": "bash",
+      "args": [
+        "${workspaceFolder}/scripts/ensure-node.sh",
+        "npm",
+        "run",
+        "start"
+      ],
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": "none",
+      "isBackground": true,
+      "presentation": { "reveal": "always" }
+    }
+  ]
+}
